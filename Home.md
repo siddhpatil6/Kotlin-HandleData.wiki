@@ -13,7 +13,7 @@ There are three ways you can do it
 * onSaveInstanceState
 * onRestoreInstanceState
 
-* On Saved instance state method, here we saved data before destroy method get called
+### On Saved instance state method, here we saved data before destroy method get called
  
 `override fun onSaveInstanceState(outState: Bundle?) `
 
@@ -29,7 +29,7 @@ There are three ways you can do it
 `}`
 
 
-* on restore instance state method, it retrieves data from the bundle
+### on restore instance state method, it retrieves data from the bundle
 
 `override fun onSaveInstanceState(outState: Bundle?) `
 
